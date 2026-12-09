@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Datenschutzerklärung für Offline Background Remover (Cutout)</title>
+  <link rel="canonical" href="https://krixoko.github.io/cutout-privacy/de.html">
+  <link rel="alternate" hreflang="de" href="https://krixoko.github.io/cutout-privacy/de.html">
+  <link rel="alternate" hreflang="en" href="https://krixoko.github.io/cutout-privacy/">
+  <link rel="alternate" hreflang="x-default" href="https://krixoko.github.io/cutout-privacy/">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #F7F9FA;
+      --surface: #ECF0F2;
+      --fg: #1F3038;
+      --muted: #5D6B72;
+      --accent: #0D7480;
+      --hairline: rgba(31, 48, 56, 0.14);
+      font: 17px/1.65 system-ui, -apple-system, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #10191D;
+        --surface: #1A272D;
+        --fg: #F1F5F6;
+        --muted: #9EA7AB;
+        --accent: #5CCBD8;
+        --hairline: rgba(241, 245, 246, 0.14);
+      }
+    }
+    body {
+      max-width: 46rem;
+      margin: 2.5rem auto;
+      padding: 0 1.25rem 3rem;
+      background: var(--bg);
+      color: var(--fg);
+    }
+    nav {
+      display: flex;
+      justify-content: flex-end;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--hairline);
+      margin-bottom: 1.75rem;
+    }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    h1, h2 { line-height: 1.25; }
+    h2 { margin-top: 2rem; font-size: 1.25rem; }
+    .meta { color: var(--muted); }
+    .lead { background: var(--surface); border-radius: 18px; padding: 1rem 1.25rem; }
+    address { font-style: normal; }
+  </style>
+</head>
+<body>
+<nav><a href="./" hreflang="en">English</a></nav>
+<main>
+  <h1>Datenschutzerklärung für Offline Background Remover (Cutout)</h1>
+  <p class="meta">Stand: 9. Dezember 2026</p>
+
+  <p class="lead">Kurz gesagt: Deine Fotos werden auf deinem Handy verarbeitet und nie hochgeladen. Die App hat kein Konto und keine Analyse. Das Internet wird nur für das Werbebanner der kostenlosen Version und für den optionalen Kauf genutzt.</p>
+
+  <h2>Verantwortlicher und Kontakt</h2>
+  <address>
+    Alex Ovcinnikov<br>
+    c/o IP-Management #6542<br>
+    Ludwig-Erhard-Straße 18<br>
+    20459 Hamburg, Deutschland<br>
+    <a href="mailto:kroxoko@gmail.com">kroxoko@gmail.com</a>
+  </address>
+
+  <h2>Fotos bleiben auf deinem Gerät</h2>
+  <p>Cutout entfernt Hintergründe mit Modellen für maschinelles Lernen, die Teil der App sind. Die Modelle laufen auf dem Prozessor oder dem Grafikchip deines Handys. Kein Foto, keine Freistellung und kein Teil davon wird an den Entwickler oder an einen Server gesendet, und die App funktioniert ohne Internetverbindung.</p>
+  <p>Du gibst der App nur die Fotos, die du auswählst: über die Fotoauswahl von Android, indem du ein Foto an die App teilst, oder indem du eines mit deiner Kamera-App aufnimmst. Die App hat keine Berechtigung, deine Galerie zu lesen, und keine Kameraberechtigung.</p>
+  <p>Für jedes geöffnete Foto speichert die App eine Kopie, die Freistellungsmaske, eine kleine Vorschau und deine Einstellungen in ihrem privaten Speicher, damit du es später weiter bearbeiten kannst. Andere Apps können diesen Speicher nicht lesen. Er ist von der Cloud-Sicherung von Android und von der Übertragung auf ein anderes Gerät ausgenommen.</p>
+  <p>Wenn du ein Bild speicherst, wird es unter <code>Pictures/Cutout</code> im gemeinsamen Speicher deines Handys abgelegt. Dort sehen es deine Galerie und andere Apps mit Medienzugriff. Wenn du ein Bild teilst oder kopierst, erhält es die App, die du auswählst.</p>
+
+  <h2>Verwendete Berechtigungen</h2>
+  <ul>
+    <li><strong>Netzwerkzugriff (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> nur für Google AdMob, die Google User Messaging Platform (UMP) und Google Play Billing, um die Einwilligung zu prüfen, in der kostenlosen Version das Banner anzuzeigen und den optionalen Kauf zu bestätigen.</li>
+    <li><strong>Werbe-ID (<code>com.google.android.gms.permission.AD_ID</code>):</strong> vom Google Mobile Ads SDK deklariert; siehe „Werbung und Einwilligung“.</li>
+    <li><strong>Speicher (<code>WRITE_EXTERNAL_STORAGE</code>), nur Android 8 und 9:</strong> wird abgefragt, wenn du ein Bild in der Galerie speicherst. Neuere Android-Versionen brauchen dafür keine Berechtigung.</li>
+  </ul>
+
+  <h2>Werbung und Einwilligung</h2>
+  <p>Die kostenlose Version zeigt ein verankertes adaptives Google-AdMob-Banner unten auf dem Startbildschirm und auf dem Bildschirm, der ein gespeichertes Bild bestätigt, nie im Editor. Google kann dabei IP-Adressen, ungefähren Standort, Geräte- oder Werbe-IDs, Interaktionen mit Anzeigen und Diagnosedaten verarbeiten, um Anzeigen auszuliefern, zu messen und vor Missbrauch zu schützen. Deine Fotos gehören nicht dazu. Siehe <a href="https://policies.google.com/privacy?hl=de">Datenschutzerklärung von Google</a> und <a href="https://policies.google.com/technologies/partner-sites?hl=de">wie Google Daten aus Partner-Apps nutzt</a>.</p>
+  <p>Die Google User Messaging Platform prüft beim Start, ob in deiner Region eine Einwilligung nötig ist. Anzeigen werden erst angefordert, wenn diese Prüfung es erlaubt (Art. 6 Abs. 1 lit. a DSGVO, soweit eine Einwilligung erforderlich ist). Wo Datenschutzoptionen gelten, kannst du deine Auswahl jederzeit unter <strong>Einstellungen → Info → Datenschutz bei Werbung</strong> prüfen oder widerrufen.</p>
+
+  <h2>Einmalkauf (Werbung entfernen)</h2>
+  <p>Google Play wickelt den optionalen Einmalkauf <em>Werbung entfernen</em> (<code>remove_ads</code>) über dein Google-Play-Konto ab. Die App erhält nur die Kaufbestätigung und den Berechtigungsstatus, die nötig sind, um das Banner zu entfernen (Art. 6 Abs. 1 lit. b DSGVO). Zahlungsdaten bleiben bei Google Play.</p>
+
+  <h2>Löschung, Kinder und deine Rechte</h2>
+  <p>Eine einzelne Freistellung löschst du, indem du sie auf dem Startbildschirm gedrückt hältst, alle zusammen unter <strong>Einstellungen → Speicher → Alle Freistellungen löschen</strong>. Wenn du den App-Speicher leerst oder die App deinstallierst, wird alles entfernt, was sie gespeichert hat. Bilder, die du in der Galerie gespeichert hast, bleiben dort, bis du sie in deiner Galerie löschst. Die App richtet sich nicht an Kinder unter 13 Jahren (bzw. dem jeweils geltenden Mindestalter).</p>
+  <p>GitHub Pages hostet diese Seite und verarbeitet dabei technische Verbindungsdaten wie IP-Adressen; diese Seite verwendet keine Analyse- oder Werbeskripte. Wenn du dem Verantwortlichen schreibst, werden deine Adresse und Nachricht nur zur Beantwortung verwendet. Nach der DSGVO hast du das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit, Widerspruch und Beschwerde bei einer Aufsichtsbehörde.</p>
+</main>
+</body>
+</html>
